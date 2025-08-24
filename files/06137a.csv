@@ -1,0 +1,41 @@
+﻿集团,车种,品牌,车型,2020年1月,2020年2月,2020年3月,2020年4月,2020年5月,2019年1月,2019年2月,2019年3月,2019年4月,2019年5月
+丰田集团,Include all models (Imported Cars),雷克萨斯,Lexus CT,10,9,4,2,3,6,3,2,2,1
+丰田集团,Include all models (Imported Cars),雷克萨斯,Lexus ES,315,286,232,282,482,264,466,559,531,699
+丰田集团,Include all models (Imported Cars),雷克萨斯,Lexus IS,3,5,1,1,1,0,0,1,0,1
+丰田集团,Include all models (Imported Cars),雷克萨斯,Lexus LC,0,3,2,0,1,0,0,2,4,3
+丰田集团,Include all models (Imported Cars),雷克萨斯,Lexus LS,13,10,10,13,9,1,7,29,42,19
+丰田集团,Include all models (Imported Cars),雷克萨斯,Lexus NX,73,56,41,48,48,38,52,73,68,80
+丰田集团,Include all models (Imported Cars),雷克萨斯,Lexus RC,0,0,0,0,0,0,0,0,0,0
+丰田集团,Include all models (Imported Cars),雷克萨斯,Lexus RCF,0,0,0,0,0,0,0,0,0,2
+丰田集团,Include all models (Imported Cars),雷克萨斯,Lexus RX,51,66,77,64,83,53,72,94,91,111
+丰田集团,Include all models (Imported Cars),雷克萨斯,Lexus UX,44,40,44,51,100,81,77,100,88,91
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,E-Class,2353,1483,1551,2146,2783,2760,1885,3346,3174,2387
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,CLS-Class,569,171,581,671,723,345,166,621,519,334
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,C-Class,317,367,464,684,699,250,167,128,287,323
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,A-Class,22,941,681,576,574,832,598,495,478,323
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,S-Class,915,352,321,562,490,200,110,65,724,1656
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,GLE-Class,229,105,137,34,385,23,750,509,1207,685
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,GLC-Class,702,716,663,961,308,467,355,1175,713,655
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,CLA-Class,6,48,264,706,299,79,24,7,3,129
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,AMG-GT,3,169,238,232,184,20,14,18,362,265
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,AMG,278,386,159,143,73,0,0,0,0,0
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,Mercedes-Maybach S-Class,82,43,27,19,25,3,1,6,3,3
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,SLC-Class,6,17,3,1,4,0,0,0,0,0
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,EQC,6,5,2,10,3,12,13,80,137,67
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,GLS-Class,0,10,2,0,1,202,87,77,53,214
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,GLA-Class,2,2,0,0,0,120,242,249,143,214
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,SL-Class,2,0,0,0,0,0,0,0,0,0
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,G-Class,0,0,0,0,0,268,317,195,164,101
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,GLB,0,0,0,0,0,337,978,626,463,313
+戴姆勒集团,Include all models (Imported Cars),梅赛德斯-奔驰,Mercedes-Maybach GLS-Class,0,0,0,0,0,0,0,0,0,21
+通用集团,Cars,雪佛兰,Camaro,20,11,22,11,4,1,12,7,10,11
+通用集团,Cars,雪佛兰,Chevrolet Bolt,11,325,430,308,82,0,43,132,133,307
+通用集团,Pickup,雪佛兰,Chevrolet Colorado,777,350,329,394,478,499,159,282,204,64
+通用集团,SUV/CDV,雪佛兰,Equinox,77,82,119,112,144,303,182,15,47,1
+通用集团,Cars,雪佛兰,Impala,0,0,0,0,1,0,0,0,0,0
+通用集团,Cars,雪佛兰,Malibu,398,276,535,624,823,373,217,298,256,236
+通用集团,Cars,雪佛兰,Spark,2589,2115,2551,2131,2066,2276,1759,1693,1678,1647
+通用集团,SUV/CDV,雪佛兰,Trailblazer,0,608,3187,1757,956,1189,1285,2130,2020,1338
+通用集团,SUV/CDV,雪佛兰,Traverse,257,240,532,263,372,184,274,303,372,298
+通用集团,SUV/CDV,雪佛兰,Trax (Tracker),0,0,0,0,0,337,349,342,342,351
+通用集团,Cars,雪佛兰,Volt,0,0,0,0,0,0,0,0,0,0
